@@ -39,6 +39,7 @@ The player will use commands to interact with the world:
 
 ### Ending
 Depending on which items the player has on entering the final room he will have one of the 3 different endings.
-- **No spear**: The player dies facing the Smilodon.
+- **No spear and no meat**: The player dies facing the Smilodon.
+- **Meat**: The player distracts the Smilodon for a while, but it ends up getting caught and killed.
 - **Spear**: The player kills the Smilodon, but also dies wounded by the great creature.
-- **Spear and spoiled meat**: The player distracts the creature with the meat and wins killing the creature from behind.
+- **Spear and meat**: The player distracts the creature with the spoiled meat and wins killing the creature from behind.
