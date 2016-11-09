@@ -1,4 +1,3 @@
-# Tribal Zork
 This game has been created as a tribute to the original Zork using the same gameplay mechanics.
 
 
