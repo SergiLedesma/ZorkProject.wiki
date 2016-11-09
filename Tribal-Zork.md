@@ -9,7 +9,7 @@ The player, introducing command lines, has to explore the world and find his way
 
 ### Map
 The map has 9 rooms to explore. In those rooms the player will have to pick up items and manipulate them to win the game.
-
+![](https://dl.dropboxusercontent.com/u/44900619/NEWMAP.png)
 
 ### Items
 - **Berry**: red, small and juicy fruit.
