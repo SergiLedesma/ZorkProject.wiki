@@ -9,10 +9,11 @@ The player, introducing command lines, has to explore the world and find his way
 
 ### Map
 The map has 9 rooms to explore. In those rooms the player will have to pick up items and manipulate them to win the game.
-![](https://dl.dropboxusercontent.com/u/44900619/NEWMAP.png)
+
 
 ### Items
 - **Berry**: red, small and juicy fruit.
+- **Bag**: Small leather bag. It may contain something...
 - **Branch**: a long tree limb.
 - **Flint**: a small piece of sharp flint.
 - **Vine**: a long string, it could be used as a rope.
@@ -23,19 +24,25 @@ The map has 9 rooms to explore. In those rooms the player will have to pick up i
 ### Gameplay
 The player will use commands to interact with the world:
 
-**1 word commands:**
-- Look
-- Inventory
-- Quit
+| 1 Word commands| Action |
+| --- | --- |
+|Look | Description of the close enviroment |
+|Inventory | List of player's inventory |
+|Quit | Quit the game |
 
-**2 word commands:**
-- Look (entity)
-- Go north/south/east/west/up/down (direction)
-- Get/Pick/Take (item)
-- Drop (item)
-- Craft (receipe)
-- Eat (item)
+| **2 Word commands**| | Action |
+| --- | --- | --- |
+|Look  |(entity)| Detailed description |
+|Go |(direction)| Player movement towards that direction |
+|Get/Pick/Take |(item)| Add item to player's inventory |
+|Drop |(item)| Remove item from player's inventory and leave it on the floor |
+|Craft |(receipe)| Remove receipe's items from inventory and add the crafted one |
+|Eat |(item)| Remove item from player's inventory and enjoy the food |
+|Open |(container)| Open the container and leave it's items on the floor |
 
+| **4 Word commands**| | | | Action |
+| --- | --- | --- | --- | --- |
+|Put |(item)| in  |(container)| Remove item from player's inventory and store it inside the container |
 
 ### Ending
 Depending on which items the player has on entering the final room he will have one of the 3 different endings.
