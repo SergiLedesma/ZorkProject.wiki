@@ -38,7 +38,7 @@ The player will use commands to interact with the world:
 |Drop |(item)| Remove item from player's inventory and leave it on the floor |
 |Craft |(receipe)| Remove receipe's items from inventory and add the crafted one |
 |Eat |(item)| Remove item from player's inventory and enjoy the food |
-|Open |(container)| Open the container and leave it's items on the floor |
+|Open |(container)| Open the container and put its content in player's inventory |
 
 | **4 Word commands**| | | | Action |
 | --- | --- | --- | --- | --- |
